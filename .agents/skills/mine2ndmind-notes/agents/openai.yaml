@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consult Mine2ndMind"
+  short_description: "Consult a configured dedicated note model"
+  default_prompt: "Use $mine2ndmind-notes to discuss this project's findings with the configured note model and hand off useful notes with source links."

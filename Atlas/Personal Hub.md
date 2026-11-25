@@ -1,17 +1,13 @@
-# Personal Hub
+---
+title: Personal Hub
+status: retired
+updated: 2026-11-25
+---
 
-## Overview
+# Personal Hub — Retired
 
-This area contains personal field journals, life history, health-related notes, livelihood material, reflections, and practices, as described on [[Home]]. Its index groups notes across family and relationships, health, journals, life story, livelihood, practices, and reflections; all indexed notes are labeled `reference` in [[Personal/_index|the area index]].
+[[Home|Home]] · [[Atlas/_index|Atlas]]
 
-## Active Threads & Projects
+The Personal source directory was removed from main in commit `641f3ce` (Delete Personal directory). This former hub records that change; its earlier area index and source links are no longer active navigation.
 
-- No active or distilled threads are identified in [[Personal/_index|the area index]].
-
-## Key Decisions & Canon
-
-- The index labels every listed note `reference`; it does not identify active or distilled decision, architecture, or canon notes. Source: [[Personal/_index|the area index]].
-
-## Open Questions / Contradictions
-
-- The index does not identify active or distilled notes, so current thread status and any decision or canon conflicts cannot be established from the indexed status labels. Source: [[Personal/_index|the area index]].
+The Note Agent follows the current directories and does not recreate this area from an older map. Earlier versions remain part of Git history.
