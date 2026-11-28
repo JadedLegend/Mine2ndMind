@@ -1,13 +1,13 @@
 ---
 title: Personal Hub
-status: retired
+status: active
 updated: 2026-11-25
 ---
 
-# Personal Hub — Retired
+# Personal Hub
 
-[[Home|Home]] · [[Atlas/_index|Atlas]]
+[[Home|Home]] · [[Atlas/_index|Atlas]] · [[Personal/_index|Personal Index]]
 
-The Personal source directory was removed from main in commit `641f3ce` (Delete Personal directory). This former hub records that change; its earlier area index and source links are no longer active navigation.
+Personal contains 77 source notes across family and relationships, health, journals from Peru and West Palm, life story, livelihood, practices, and reflections. Browse the [[Personal/_index|complete index]] for individual notes.
 
-The Note Agent follows the current directories and does not recreate this area from an older map. Earlier versions remain part of Git history.
+On November 25, 2026, the user requested restoration after reporting a possible accidental deletion. All 77 notes were recovered from verified, byte-identical backups, with their existing names and subfolders preserved. See [[Atlas/Personal Recovery Inventory|the recovery record]]. Source prose has not been rewritten or newly distilled.

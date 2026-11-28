@@ -6,6 +6,6 @@ For an AI agent, start with [AGENTS.md](AGENTS.md). The [Note Agent](Atlas/Note%
 
 Link other projects to this repository and ask their agents to hand off useful notes or decisions with source references. The projects retain their code and working material. A linked repository is not automatically monitored.
 
-The active source areas are Projects, Skills & AI, Writing & Worlds, Music, and Ideas & Research. Atlas holds navigation, decisions, the Inbox, and organizational records. Read the live directories before relying on an older map.
+The active source areas are Projects, Skills & AI, Writing & Worlds, Music, Ideas & Research, and Personal. Atlas holds navigation, decisions, the Inbox, and organizational records. Read the live directories before relying on an older map.
 
 The semantic retrieval pilot is on a separate branch. The active vault can be maintained through Markdown and links; Xerj remains set aside.

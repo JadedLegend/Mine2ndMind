@@ -6,7 +6,7 @@ tags:
 
 # Home
 
-Welcome to **Mine2ndMind**. The active vault has five content areas, with Atlas for navigation, capture, and upkeep.
+Welcome to **Mine2ndMind**. The active vault has six content areas, with Atlas for navigation, capture, and upkeep.
 
 ## 1. [[Atlas/_index|Atlas]]
 Navigation, decisions, review records, and vault organizational maps.
@@ -37,6 +37,11 @@ Song lyrics, album and EP concepts, rhythmic poetry, and sonic explorations.
 Long-form philosophical essays, meta-science hypotheses, social critiques, and technology frameworks.
 - **Folder**: `Ideas & Research/`
 - **Research Areas**: [[Ideas & Research/Meta Science/Unified Theory|Meta Science]] · Essays · Society · Philosophy · Technology · Language · Mathematical Explorations
+
+## 7. [[Personal/_index|Personal]]
+Field journals, life history, health notes, livelihood, reflections, and grounding practices.
+- **Folder**: `Personal/`
+- **Start here**: [[Atlas/Personal Hub|Personal Hub]] · [[Personal/Journals/Peru/🌿 Amazon Journal — Peru, 2013 (Complete Transcription)|Peru 2013 Journal]] · [[Personal/Journals/West Palm/Original|West Palm Journal]]
 
 ## Pick up where you left off
 

@@ -15,6 +15,7 @@
 - [[Atlas/Organization Review|Organization Review]] — an earlier organization snapshot; check Home and the directories for the active structure.
 - [[Atlas/Import Log|Import Log]] — import and migration records.
 - [[Atlas/Review|Review]] — earlier comparison records.
-- [[Atlas/Personal Hub|Retired Personal hub]] — records the removed area without restoring its sources.
+- [[Atlas/Personal Hub|Personal Hub]] — restored journals, health notes, reflections, and other personal material.
+- [[Atlas/Personal Recovery Inventory|Personal recovery record]] — verified backup inventory and restoration details.
 
 The Archive contains older browse maps. Their references can describe material that has since moved or been removed.

@@ -26,3 +26,7 @@ The user expects to use an OpenRouter key and would also like subscription sign-
 Nine launcher/tool checks passed, including a real Pi session constructed without inference and simulated successful/partial handoffs. The six index-builder tests and skill validation also passed. Installed the caller skill under the user's local Codex skills directory and verified its status command. No paid or subscription model request was made. These checks do not verify live provider authentication or model quality.
 
 Next pass: choose an exact model, configure credentials through Pi or the provider environment variable, then validate one bounded consultation before describing the live connection as verified. A ChatGPT subscription route can use Pi's `openai-codex` provider with its own sign-in. No background schedule exists. Keep existing imported link gaps separate from newly introduced errors.
+
+## 2026-11-25 — Personal restoration
+
+At the user's explicit request, restored all 77 Personal source notes from byte-identical DocumentsToGoThrough backups into the Desktop Git checkout and this worktree. Verified every restored SHA-256, rebuilt and checked both Personal indexes, reconnected navigation, and saved the inventory and source mapping in both copies. Other local edits and deletions remain untouched; no GitHub push was made.
